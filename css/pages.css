@@ -558,3 +558,36 @@
 .simple-page h1 { font-size: 40px; }
 .simple-page p { font-size: 17px; color: var(--text-soft); }
 @media (max-width: 600px) { .simple-page__box { padding: 40px 24px; } .simple-page h1 { font-size: 32px; } }
+
+/* ---------- Services: fire protection (Engineered Fire Piping) ---------- */
+.fire { padding-top: 24px; }
+.fire__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; }
+.fire__head .section-head { max-width: 720px; }
+.eyebrow--fire { color: #C8102E; }
+.fire-feature { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); border-radius: var(--radius); overflow: hidden; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%); color: #C9D4E0; box-shadow: 0 30px 60px -40px rgba(11, 22, 38, .55); }
+.fire-feature__media { position: relative; min-height: 380px; }
+.fire-feature__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 60%; }
+.fire-feature__body { display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 48px 52px; }
+.fire-feature__label { display: inline-flex; align-items: center; gap: 12px; font: 600 13px/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: #FF8A5B; }
+.fire-feature__label::before { content: ""; width: 28px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #C8102E, var(--orange)); }
+.fire-feature h3 { color: var(--white); font-size: clamp(26px, 2.6vw, 34px); line-height: 1.15; letter-spacing: -.02em; }
+.fire-feature p { font-size: 17px; line-height: 1.7; }
+.fire-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.fire-card { display: flex; flex-direction: column; overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 30px 60px -48px rgba(11, 22, 38, .45); transition: translate .3s var(--ease), box-shadow .3s; }
+.fire-card:hover { translate: 0 -4px; box-shadow: 0 36px 64px -40px rgba(11, 22, 38, .5); }
+.fire-card__media { aspect-ratio: 900 / 550; overflow: hidden; background: #EEF0F3; }
+.fire-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.fire-card:hover .fire-card__media img { transform: scale(1.04); }
+.fire-card__body { display: flex; flex-direction: column; gap: 12px; padding: 28px 32px 32px; }
+.fire-card h3 { font-size: 22px; }
+.fire-card p { font-size: 15.5px; line-height: 1.65; color: var(--text-soft); }
+@media (max-width: 900px) {
+  .fire-feature { grid-template-columns: 1fr; }
+  .fire-feature__media { min-height: 300px; }
+  .fire-feature__body { padding: 32px 28px; }
+}
+@media (max-width: 760px) {
+  .fire-grid { grid-template-columns: 1fr; }
+  .fire-card__body { padding: 24px; }
+  .fire-feature__media { min-height: 240px; }
+}
