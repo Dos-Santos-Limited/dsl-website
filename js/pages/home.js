@@ -16,23 +16,12 @@
   if (!box) return;
 
   var DELAY = 5000;                                   // time per slide (ms)
-  var dotsBox = document.querySelector('.home-hero__dots');
-  var slides = [], dots = [], current = 0, timer = null;
+  var slides = [], current = 0, timer = null;
 
   function build() {
     slides = Array.prototype.filter.call(box.querySelectorAll('.home-hero__slide'), function (img) {
       return !img.dataset.failed;
     });
-    dotsBox.innerHTML = '';
-    dots = slides.map(function (_, i) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('aria-label', 'Show photo ' + (i + 1));
-      b.addEventListener('click', function () { show(i); restart(); });
-      dotsBox.appendChild(b);
-      return b;
-    });
-    dotsBox.hidden = slides.length < 2;
     if (current >= slides.length) current = 0;
     show(current);
   }
@@ -41,10 +30,6 @@
     if (!slides.length) return;
     current = (i + slides.length) % slides.length;
     slides.forEach(function (s, n) { s.classList.toggle('is-active', n === current); });
-    dots.forEach(function (d, n) {
-      d.classList.remove('is-active');
-      if (n === current) { void d.offsetWidth; d.classList.add('is-active'); }  // restart the fill animation
-    });
   }
 
   function restart() {
