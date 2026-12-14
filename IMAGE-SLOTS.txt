@@ -11,8 +11,6 @@ index.html
 ----------
   [ ] images/hero pic.jpg
   [ ] images/hero pic 2.jpg
-  [ ] images/hero-slideshow 1.jpg
-  [ ] images/hero-slideshow 4.jpg
   [ ] images/logo_altrad.png
   [ ] images/eni-ghana.jpg
   [ ] images/clients/mtn.png
