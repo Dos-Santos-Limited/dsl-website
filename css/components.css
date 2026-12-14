@@ -206,13 +206,10 @@ a:hover .link-arrow .icon { transform: translateX(4px); }
   background: linear-gradient(0deg, rgba(8, 16, 32, .92) 0%, rgba(8, 16, 32, .65) 28%, rgba(8, 16, 32, 0) 55%);
   transition: background .3s;
 }
-.advisory-card:hover .advisory-card__shade { background: linear-gradient(0deg, rgba(8, 16, 32, .97) 0%, rgba(8, 16, 32, .9) 70%, rgba(8, 16, 32, .55) 100%); }
 .advisory-card__body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 0 32px 30px; display: flex; flex-direction: column; }
 .advisory-card h3 { color: var(--advisory-text); font-size: 24px; padding-bottom: 18px; border-bottom: 1px solid rgba(255, 255, 255, .35); }
 .advisory-card.is-big h3 { font-size: 34px; }
 .advisory-card__text { max-height: 0; opacity: 0; overflow: hidden; font-size: 17px; line-height: 1.65; color: var(--line); transition: max-height .4s, opacity .3s, margin .4s; }
-.advisory-card:hover .advisory-card__text,
-.advisory-card:focus-visible .advisory-card__text,
 .advisory-card.is-big .advisory-card__text { max-height: 160px; opacity: 1; margin-top: 22px; }
 .advisory-card__more { display: inline-flex; align-items: center; gap: 14px; margin-top: 20px; color: var(--advisory-text); font: 600 16px/1 var(--font-body); transition: color .2s, gap .2s; }
 .advisory-card:hover .advisory-card__more { color: var(--orange); gap: 18px; }
