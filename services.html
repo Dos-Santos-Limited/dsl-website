@@ -348,7 +348,7 @@
             <div class="support-card__reel">
               <!-- Slide 1: Maintenance and support -->
               <div class="support-card__layer">
-                <div class="support-card__media photo-placeholder"><img data-slot src="images/services/hero-option-1.jpg" alt="Maintenance and support" loading="lazy"></div>
+                <div class="support-card__media photo-placeholder"><img data-slot src="images/services/maintenance-support-steel.jpg" alt="Two workers in hard hats and high-visibility vests cutting and fitting steel on site" loading="lazy"></div><!-- Photo by Harrun Muhammad on Pexels (free Pexels licence) -->
                 <div class="support-card__shade"></div>
                 <div class="support-card__body">
                   <h3>Maintenance &amp; support</h3>
@@ -388,9 +388,18 @@
             </div>
           </article>
 
-          <!-- Transport -->
-          <article class="support-card">
-            <div class="support-card__media photo-placeholder"><img data-slot src="images/services/toyota-hiace.webp" alt="Transport" loading="lazy"></div>
+          <!-- Transport carousel: a new vehicle photo every 5 seconds (same timing as
+               Maintenance and support). To add a vehicle, copy one support-card__layer
+               line below and change its image and alt text. The dots update by themselves.
+               Number plates on the photos were painted blank. -->
+          <article class="support-card support-card--combo">
+            <div class="support-card__reel">
+              <div class="support-card__layer"><div class="support-card__media photo-placeholder"><img data-slot src="images/services/toyota-hiace.webp" alt="White Toyota Hiace passenger van" loading="lazy"></div></div>
+              <div class="support-card__layer"><div class="support-card__media photo-placeholder"><img data-slot src="images/services/transport-luxury-sedans.jpg" alt="Row of black BMW 7 Series luxury cars" loading="lazy"></div></div> <!-- photo by Safi Erneste on Pexels (free licence) -->
+              <div class="support-card__layer"><div class="support-card__media photo-placeholder"><img data-slot src="images/services/transport-sedan.jpg" alt="Silver Toyota Avalon sedan" loading="lazy"></div></div> <!-- photo by NAM CZ on Unsplash (free licence) -->
+              <div class="support-card__layer"><div class="support-card__media photo-placeholder"><img data-slot src="images/services/transport-suvs.jpg" alt="Three Toyota Land Cruiser SUVs parked side by side" loading="lazy"></div></div> <!-- photo by Safi Erneste on Pexels (free licence) -->
+              <div class="support-card__layer"><div class="support-card__media photo-placeholder"><img data-slot src="images/services/transport-coach-bus.jpg" alt="White Hyundai Universe coach bus" loading="lazy"></div></div> <!-- photo by Safi Erneste on Pexels (free licence) -->
+            </div>
             <div class="support-card__shade"></div>
             <div class="support-card__body">
               <h3>Transport</h3>
