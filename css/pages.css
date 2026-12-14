@@ -80,7 +80,8 @@
   transition: opacity 1.6s ease, transform 7s ease-out;
 }
 .home-hero__slide.is-active { opacity: 1; transform: scale(1); }
-.home-hero__shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11, 22, 38, .95) 0%, rgba(11, 22, 38, .75) 45%, rgba(11, 22, 38, .2) 100%); }
+.home-hero__shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11, 22, 38, .86) 0%, rgba(11, 22, 38, .62) 38%, rgba(11, 22, 38, .12) 72%, rgba(11, 22, 38, 0) 100%); }
+@media (max-width: 760px) { .home-hero__shade { background: linear-gradient(180deg, rgba(11, 22, 38, .55) 0%, rgba(11, 22, 38, .78) 100%); } }
 .home-hero__inner { position: relative; z-index: 2; width: 100%; padding-top: 96px; padding-bottom: 150px; }
 .home-hero__text { max-width: 720px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
 .home-hero h1 { color: var(--white); font-size: 72px; line-height: 1.02; letter-spacing: -.025em; }
